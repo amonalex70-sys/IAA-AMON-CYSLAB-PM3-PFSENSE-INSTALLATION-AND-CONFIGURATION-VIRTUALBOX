@@ -81,3 +81,26 @@ It supports hands-on practice in the following areas:
 | 📡 LAN Network Address | 10.0.10.0/24 |
 | 🖥️ Firewall Hostname | pfsense |
 | 🔐 Management Interface | WebConfigurator (HTTPS) |
+
+
+## ⚙️ pfSense installation and configuration steps
+
+## Step 1: Download and Install pfSense in VirtualBox
+
+The pfSense installation image was downloaded from the official Netgate website and used to create a virtual machine named `pfSense` in Oracle VirtualBox. The AMD64 ISO image was attached to the virtual machine's virtual optical drive, and pfSense was installed on its virtual hard disk.
+
+**Virtual Machine Specifications**
+
+| Category | Specification |
+|---|---|
+| VM Name | `pfSense` |
+| Guest Operating System | BSD |
+| System Type | FreeBSD (64-bit) |
+| Firewall Operating System | pfSense |
+| Installation Media | AMD64 ISO |
+| Virtual Disk | Virtual Hard Disk |
+| Network Adapter 1 | NAT Network |
+| Network Adapter 2 | Internal Network |
+
+
+
