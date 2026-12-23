@@ -23,46 +23,46 @@
 
 ## 🛠️ pfSense deployment and configuration overview
 
-This project deploys pfSense as a virtual firewall in Oracle VirtualBox to establish a practical network security lab.
+This project involves deploying pfSense as a virtual firewall, router, and RADIUS server in Oracle VirtualBox to establish a secure and manageable wireless network environment.
 
-The lab uses separate WAN and LAN interfaces to manage traffic between external and internal networks. The WAN interface connects to the upstream VirtualBox NAT Network, while the LAN interface connects to an isolated Internal Network for trusted virtual machines.
+The lab uses separate WAN and LAN interfaces to provide external connectivity and an isolated internal network. The internal network is segmented into four VLANs: VLAN10 (Staff), VLAN20 (Students), VLAN30 (Guest), and VLAN99 (Management), providing logical separation of wireless network users and administrative traffic.
 
-The project explores core firewall concepts, including stateful packet inspection, Network Address Translation (NAT), traffic filtering, and rule-based access control. It also provides hands-on experience in firewall configuration, network segmentation, and security administration within a controlled virtual environment.
+The project covers firewall rules for controlling network access, FreeRADIUS integration with Windows Active Directory for centralized authentication, and Captive Portal for guest access management. It also incorporates Network Address Translation (NAT) for internet connectivity and Quality of Service (QoS) to prioritize VoIP traffic.
 
-The overall objective is to develop practical knowledge of firewall technologies and their role in protecting network infrastructure.
+The overall objective is to gain practical experience in securing, managing, and controlling wireless network access through firewall policies, network segmentation, centralized authentication, and traffic management.
 
 ## 🎯 Lab implementation objectives
 
 The main objectives of this lab are to:
 
-- Deploy and configure pfSense as a virtual firewall using Oracle VirtualBox.
-- Configure separate VirtualBox network adapters for WAN and LAN connectivity, assigning each interface to its respective virtual network.
-- Configure WAN and LAN interfaces to establish network connectivity.
-- Create and configure VLAN10, VLAN20, VLAN30, and VLAN99 for network segmentation.
-- Configure DHCP and DNS services to support IP address allocation and internal name resolution.
+- Deploy pfSense as a virtual firewall, router, and RADIUS server in Oracle VirtualBox.
+- Configure separate VirtualBox network adapters for WAN (NAT Network) and LAN (Internal Network) connectivity.
+- Create and configure VLAN10 (Staff), VLAN20 (Students), VLAN30 (Guest), and VLAN99 (Management) for network segmentation.
 - Implement firewall rules to control inter-VLAN communication and enforce network access policies.
-- Integrate RADIUS authentication with Active Directory for centralized authentication.
-- Configure Captive Portal to manage guest network access.
-- Implement NAT and QoS to manage network traffic and prioritize VoIP communication.
-- Monitor firewall activity, analyze security logs, and perform network connectivity and security testing.
-- Configure firewall backups and recovery procedures to support system maintenance.
+- Install and configure FreeRADIUS and integrate it with Windows Active Directory for centralized authentication.
+- Configure Captive Portal on the Guest VLAN to manage guest network access through voucher or social login authentication.
+- Configure Network Address Translation (NAT) to provide internet connectivity to authorized network segments.
+- Implement Quality of Service (QoS) to prioritize Voice over IP (VoIP) traffic.
+- Monitor firewall activity, analyze security logs, and test network connectivity and access control.
+- Configure firewall backup and recovery procedures to support system maintenance and restoration.
+- Document the network architecture, firewall configurations, VLANs, authentication policies, and testing results in a technical report.
 
 ## 🛡️ Lab Purpose and Security Scope
 
-This lab provides a controlled virtual environment for studying network security, firewall administration, and infrastructure protection.
+This lab provides a controlled virtual environment for studying network security, firewall administration, and wireless network security.
 
 It supports hands-on practice in the following areas:
 
-- Network segmentation and traffic isolation.
-- Firewall rule configuration and access control.
-- Stateful packet inspection and traffic filtering.
-- Network Address Translation (NAT) and traffic management.
-- DHCP, DNS, and network service configuration.
-- Centralized authentication and guest network access.
-- Network traffic monitoring and security log analysis.
-- Firewall testing, backup, and recovery procedures.
+- Network segmentation and traffic isolation using VLANs.
+- Firewall configuration, traffic filtering, and access control.
+- Stateful packet inspection and Network Address Translation (NAT).
+- Network traffic management and Quality of Service (QoS).
+- Centralized authentication using FreeRADIUS and Windows Active Directory.
+- Wireless guest access management through Captive Portal.
+- Network monitoring, traffic analysis, and security log management.
+- Firewall security testing, backup, and recovery procedures.
 
-**⚠️ Security Notice:** All configurations and security tests must remain within the authorized lab environment or be performed on systems for which explicit permission has been granted. Unauthorized access, modification, or testing of external systems and networks is prohibited.
+**⚠️ Security Notice:** All configurations and security testing must remain within the authorized lab environment or be performed on systems for which explicit permission has been granted. Unauthorized access or testing of external networks is prohibited.
 
 ## ⚙️ Lab infrastructure and system specifications
 
