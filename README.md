@@ -2,7 +2,7 @@
 
 # pfSense Installation and Configuration in VirtualBox
 
-**Deploying and configuring pfSense Firewall in Oracle VirtualBox, focusing on WAN/LAN interfaces, network segmentation, and firewall administration.**
+**Deploying and configuring pfSense Firewall in VirtualBox, focusing on WAN/LAN interfaces, network segmentation, and firewall administration.**
 
 <p align="center">
   <img src="https://img.shields.io/badge/Project-pfSense%20Firewall-404040?style=flat-square&labelColor=C00000" />
