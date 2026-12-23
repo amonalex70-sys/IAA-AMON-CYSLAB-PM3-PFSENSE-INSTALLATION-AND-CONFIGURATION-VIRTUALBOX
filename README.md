@@ -119,6 +119,8 @@ The `em0` interface provides external network connectivity, while `em1` provides
 
 After assigning and configuring both interfaces, pfSense was ready for further configuration through the WebConfigurator at `https://10.0.10.1`.
 
+<img width="925" height="613" alt="WAN_LAN-interface" src="https://github.com/user-attachments/assets/374606f8-2836-4642-95cb-35004ef13022" />
+
 
 
 
