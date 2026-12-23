@@ -115,7 +115,7 @@ During pfSense interface assignment, the two virtual network adapters were ident
 | `em0` (WAN) | Adapter 1 | NAT Network | DHCP |
 | `em1` (LAN) | Adapter 2 | Internal Network | `10.0.10.1/24` |
 
-The `em0` interface provides external network connectivity, while `em1` provides an isolated internal network.
+em0 is the WAN Ethernet interface, connected to the VirtualBox NAT Network for external connectivity. em1 is the LAN Ethernet interface, connected to the Internal Network for internal device communication and pfSense administration.
 
 After assigning and configuring both interfaces, pfSense was ready for further configuration through the WebConfigurator at `https://10.0.10.1`.
 
