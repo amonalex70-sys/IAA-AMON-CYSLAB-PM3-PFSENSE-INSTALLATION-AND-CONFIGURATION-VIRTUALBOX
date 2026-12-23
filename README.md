@@ -130,6 +130,9 @@ The pfSense WebConfigurator was accessed through a browser at `https://10.0.10.1
 
 The initial Setup Wizard was completed, and the default administrator password was changed to secure firewall management.
 
+<img width="1366" height="741" alt="pfSense-webInterface" src="https://github.com/user-attachments/assets/563bd4a2-1024-4e60-8921-2e8c6dcc4fb4" />
+
+
 
 
 
