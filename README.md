@@ -85,9 +85,9 @@ It supports hands-on practice in the following areas:
 
 ## ⚙️ pfSense installation and configuration steps
 
-## Step 1: Download and Install pfSense in VirtualBox
+## Step 1: Add and Install pfSense in VirtualBox
 
-The pfSense installation image was downloaded from the official Netgate website and used to create a virtual machine named `pfSense` in Oracle VirtualBox. The AMD64 ISO image was attached to the virtual machine's virtual optical drive, and pfSense was installed on its virtual hard disk.
+The official pfSense AMD64 installation ISO was obtained from Netgate and mounted as virtual optical media on a newly provisioned Oracle VirtualBox virtual machine named `pfSense`. The VM was configured with a virtual hard disk and two virtual network interfaces designated for WAN and LAN connectivity before initiating the pfSense installation.
 
 **Virtual Machine Specifications**
 
@@ -102,7 +102,23 @@ The pfSense installation image was downloaded from the official Netgate website 
 | Network Adapter 1 | NAT Network |
 | Network Adapter 2 | Internal Network |
 
+**⚠️ Caution:** After installation, remove the ISO image from **VirtualBox → Settings → Storage → Optical Drive → Remove Disk from Virtual Drive**. This prevents the VM from booting into the installer again and ensures it starts pfSense from the installed virtual hard disk. Reboot the VM after removing the ISO.
+
 <img width="1416" height="789" alt="pfsense-Virtual-box-configuration" src="https://github.com/user-attachments/assets/1f6343c3-edf6-425a-a0b1-8d88dc80979e" />
+
+## Step 2: Configure WAN and LAN Interfaces
+
+During pfSense interface assignment, the two virtual network adapters were identified as follows:
+
+| pfSense Interface | VirtualBox Adapter | Network Mode | Configuration |
+|---|---|---|---|
+| `em0` (WAN) | Adapter 1 | NAT Network | DHCP |
+| `em1` (LAN) | Adapter 2 | Internal Network | `10.0.10.1/24` |
+
+The `em0` interface provides external network connectivity, while `em1` provides an isolated internal network.
+
+After assigning and configuring both interfaces, pfSense was ready for further configuration through the WebConfigurator at `https://10.0.10.1`.
+
 
 
 
