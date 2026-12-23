@@ -121,6 +121,15 @@ After assigning and configuring both interfaces, pfSense was ready for further c
 
 <img width="925" height="613" alt="WAN_LAN-interface" src="https://github.com/user-attachments/assets/374606f8-2836-4642-95cb-35004ef13022" />
 
+## Step 3: Access pfSense WebConfigurator
+
+The pfSense WebConfigurator was accessed through a browser at `https://10.0.10.1` using the default administrator credentials.
+
+- **Username:** `admin`
+- **Password:** `pfsense`
+
+The initial Setup Wizard was completed, and the default administrator password was changed to secure firewall management.
+
 
 
 
