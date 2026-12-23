@@ -64,23 +64,23 @@ It supports hands-on practice in the following areas:
 
 **⚠️ Security Notice:** All configurations and security testing must remain within the authorized lab environment or be performed on systems for which explicit permission has been granted. Unauthorized access or testing of external networks is prohibited.
 
-## ⚙️ Lab infrastructure and system specifications
+## Lab Infrastructure and System Specifications
 
 | 🧩 Component | ⚙️ Configuration |
 |---|---|
-| 🖥️ Host Operating System | Kali Linux 2026.3 |
+| 🖥️ Lab OS | Kali Linux 2026.3 |
 | 🧠 Host RAM | 8 GB |
 | ⚡ Processor | Intel Core i5 |
 | 🧰 Virtualization Platform | Oracle VirtualBox 7.2.20 |
-| 🔥 Firewall Operating System | pfSense |
+| 🔥 Firewall OS | pfSense |
+| 🧠 Firewall VM RAM | 2096 MB |
 | 🌐 WAN Network Mode | NAT Network |
-| 📡 WAN Network Address | 10.0.0.0/24 |
+| 📡 WAN Network | 10.0.0.0/24 |
 | 🔄 WAN Address Assignment | DHCP |
 | 🌐 LAN Network Mode | Internal Network |
 | 📍 LAN IPv4 Address | 10.0.10.1/24 |
-| 📡 LAN Network Address | 10.0.10.0/24 |
+| 📡 LAN Network | 10.0.10.0/24 |
 | 🖥️ Firewall Hostname | pfsense |
-| 🔐 Management Interface | WebConfigurator (HTTPS) |
 
 
 ## ⚙️ pfSense installation and configuration steps
@@ -101,6 +101,8 @@ The pfSense installation image was downloaded from the official Netgate website 
 | Virtual Disk | Virtual Hard Disk |
 | Network Adapter 1 | NAT Network |
 | Network Adapter 2 | Internal Network |
+
+<img width="1416" height="789" alt="pfsense-Virtual-box-configuration" src="https://github.com/user-attachments/assets/1f6343c3-edf6-425a-a0b1-8d88dc80979e" />
 
 
 
