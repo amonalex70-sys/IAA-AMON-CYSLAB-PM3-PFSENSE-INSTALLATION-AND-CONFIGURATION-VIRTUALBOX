@@ -165,7 +165,21 @@ Static IPv4 addresses were assigned to the four VLAN interfaces, with each addre
 Each interface was enabled and configured with **Static IPv4** under its respective interface settings. The changes were saved and applied.
 
 These gateway addresses provide routing for devices within their respective VLANs, while the separate `/24` subnets maintain network segmentation.
+## Step 6: Configure DHCP Services for VLAN Interfaces
 
+DHCP services were enabled on each VLAN interface to automatically assign IPv4 addresses to connected devices. Each VLAN was configured with an independent DHCP address pool ranging from `.100` to `.200`.
 
+**DHCP Address Pool Configuration**
+
+| VLAN ID | Interface | DHCP Address Pool | Default Gateway |
+|---|---|---|---|
+| 10 | STAFF | `10.0.20.100 – 10.0.20.200` | `10.0.20.1` |
+| 20 | STUDENTS | `10.0.30.100 – 10.0.30.200` | `10.0.30.1` |
+| 30 | GUEST | `10.0.40.100 – 10.0.40.200` | `10.0.40.1` |
+| 99 | MANAGEMENT | `10.0.50.100 – 10.0.50.200` | `10.0.50.1` |
+
+The DHCP configurations were saved and applied, allowing devices on each VLAN to obtain IP addresses dynamically within their designated address ranges.
+
+<img width="1368" height="624" alt="DHCP-Config" src="https://github.com/user-attachments/assets/2c8b7557-64b9-48ae-906e-9533b3b854d9" />
 
 
