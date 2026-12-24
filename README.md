@@ -132,6 +132,25 @@ The initial Setup Wizard was completed, and the default administrator password w
 
 <img width="1366" height="741" alt="pfSense-webInterface" src="https://github.com/user-attachments/assets/563bd4a2-1024-4e60-8921-2e8c6dcc4fb4" />
 
+## Step 4: Configure VLANs for Network Segmentation
+
+VLANs were created in pfSense using the LAN interface `em1` as the parent interface to logically separate network traffic.
+
+The following VLANs were defined:
+
+| Parent Interface | VLAN ID (Tag) | VLAN Priority | Network Segment |
+| ---------------- | ------------- | ------------- | --------------- |
+| `em1` (LAN)      | 10            | Default       | Staff           |
+| `em1` (LAN)      | 20            | Default       | Students        |
+| `em1` (LAN)      | 30            | Default       | Guest           |
+| `em1` (LAN)      | 99            | Default       | Management      |
+
+All four VLANs use `em1` (LAN) as their parent interface. 
+
+The VLANs were created under **Interfaces → Assignments → VLANs**, then assigned as separate interfaces for subsequent configuration.
+
+<img width="1368" height="624" alt="Vlan-configuration" src="https://github.com/user-attachments/assets/484a4f39-d207-4051-847a-055cf3a16afc" />
+
 
 
 
