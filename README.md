@@ -149,6 +149,22 @@ The VLAN interfaces were saved and applied, making them available for subsequent
 
 <img width="1368" height="624" alt="Vlan-assignment " src="https://github.com/user-attachments/assets/c0ffd96c-1b2f-4238-92ca-6cd4159c3557" />
 
+## Step 5: Configure Static IPv4 Addresses for VLAN Interfaces
+
+Static IPv4 addresses were assigned to the four VLAN interfaces, with each address serving as the default gateway for its respective network segment.
+
+**VLAN IP Addressing Scheme**
+
+| VLAN ID | Interface | Network Segment | Gateway Address | Subnet |
+|---|---|---|---|---|
+| 10 | STAFF | Staff | `10.0.20.1/24` | `10.0.20.0/24` |
+| 20 | STUDENTS | Students | `10.0.30.1/24` | `10.0.30.0/24` |
+| 30 | GUEST | Guest | `10.0.40.1/24` | `10.0.40.0/24` |
+| 99 | MANAGEMENT | Management | `10.0.50.1/24` | `10.0.50.0/24` |
+
+Each interface was enabled and configured with **Static IPv4** under its respective interface settings. The changes were saved and applied.
+
+These gateway addresses provide routing for devices within their respective VLANs, while the separate `/24` subnets maintain network segmentation.
 
 
 
