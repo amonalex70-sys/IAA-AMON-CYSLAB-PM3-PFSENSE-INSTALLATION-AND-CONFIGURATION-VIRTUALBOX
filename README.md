@@ -132,24 +132,22 @@ The initial Setup Wizard was completed, and the default administrator password w
 
 <img width="1366" height="741" alt="pfSense-webInterface" src="https://github.com/user-attachments/assets/563bd4a2-1024-4e60-8921-2e8c6dcc4fb4" />
 
-## Step 4: Configure VLANs for Network Segmentation
+## Step 4: Configure VLAN Segmentation and Interface Assignment
 
-VLANs were created in pfSense using the LAN interface `em1` as the parent interface to logically separate network traffic.
+Four IEEE 802.1Q VLANs were configured on `em1` (LAN) as the parent interface to provide Layer 2 network segmentation. Each VLAN was subsequently assigned as a logical interface in pfSense through **Interfaces → Assignments → Interface Assignments** and given a descriptive name for network identification and administration.
 
-The following VLANs were defined:
+**VLAN Configuration**
 
-| Parent Interface | VLAN ID (Tag) | VLAN Priority | Network Segment |
-| ---------------- | ------------- | ------------- | --------------- |
-| `em1` (LAN)      | 10            | Default       | Staff           |
-| `em1` (LAN)      | 20            | Default       | Students        |
-| `em1` (LAN)      | 30            | Default       | Guest           |
-| `em1` (LAN)      | 99            | Default       | Management      |
+| Parent Interface | VLAN ID (Tag) | Priority | Assigned Interface | Network Segment |
+|---|---:|---|---|---|
+| `em1` (LAN) | 10 | Default | STAFF | Staff |
+| `em1` (LAN) | 20 | Default | STUDENTS | Students |
+| `em1` (LAN) | 30 | Default | GUEST | Guest |
+| `em1` (LAN) | 99 | Default | MANAGEMENT | Management |
 
-All four VLANs use `em1` (LAN) as their parent interface. 
+The VLAN interfaces were saved and applied, making them available for subsequent IP addressing, DHCP, and firewall rule configuration.
 
-The VLANs were created under **Interfaces → Assignments → VLANs**, then assigned as separate interfaces for subsequent configuration.
-
-<img width="1368" height="624" alt="Vlan-configuration" src="https://github.com/user-attachments/assets/484a4f39-d207-4051-847a-055cf3a16afc" />
+<img width="1368" height="624" alt="Vlan-assignment " src="https://github.com/user-attachments/assets/c0ffd96c-1b2f-4238-92ca-6cd4159c3557" />
 
 
 
